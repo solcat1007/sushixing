@@ -1,5 +1,10 @@
 # 溯世行 — 国风横版跑酷游戏
 
+[![CI](https://github.com/solcat1007/sushixing/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/sushixing/actions/workflows/ci.yml)
+![Levels](https://img.shields.io/badge/eras-18%20levels-b45309)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 > 以五千年中华文明为骨，以国风水墨为皮，横版跑酷穿梭 18 个历史时代。
 > 从炎黄之战到航母出海，跑过整个华夏的春夏秋冬。
 
